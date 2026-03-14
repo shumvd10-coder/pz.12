@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Практика 12: Обработка событий</title>
+    <style>
+        body { transition: background-color 0.3s, color 0.3s; font-family: sans-serif; padding: 20px; }
+        section { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; border-radius: 8px; }
+        .box { width: 100px; height: 100px; background-color: coral; margin-top: 10px; transition: 0.2s; }
+        #counter { font-size: 24px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <!-- Задание 1: Счётчик кликов -->
+    <section>
+        <h2>Задание 1: Счётчик</h2>
+        <button id="btn-count">Кликни меня</button>
+        <p>Счётчик: <span id="counter">0</span></p>
+    </section>
+
+    <!-- Задание 2: Приветствие -->
+    <section>
+        <h2>Задание 2: Приветствие</h2>
+        <input type="text" id="name-input" placeholder="Введите имя">
+        <button id="btn-greet">Привет</button>
+    </section>
+
+    <!-- Задание 3: Переключатель темы -->
+    <section>
+        <h2>Задание 3: Тема</h2>
+        <button id="theme-toggle">Сменить тему</button>
+    </section>
+
+    <!-- Задание 4: Список дел -->
+    <section>
+        <h2>Задание 4: Список дел</h2>
+        <input type="text" id="task-input" placeholder="Новое дело">
+        <button id="add-task">Добавить</button>
+        <ul id="todo-list"></ul>
+    </section>
+
+    <!-- Задание 5: Управление размером -->
+    <section>
+        <h2>Задание 5: Размер блока</h2>
+        <button id="plus">+</button>
+        <button id="minus">-</button>
+        <div class="box" id="resize-box"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
